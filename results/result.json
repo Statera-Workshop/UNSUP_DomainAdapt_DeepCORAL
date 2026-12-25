@@ -1,0 +1,17 @@
+{
+ "name": "uab_deep_coral",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.2151,
+ "chance": 0.0267,
+ "first10_loss": 0.97196,
+ "last10_loss": 0.07289,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:58",
+ "notes": "Deep CORAL (Sun & Saenko 2016): CE + 1.0 CORAL loss (squared Frobenius distance of feature covariances / 4 d^2); source 26716 labelled, target 26716 unlabelled corrupted, test 6699; 3000 steps, source-only reference with the same budget; seed 777"
+}
